@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Molida App</string>
+    <string name="title_activity_main">Molida App</string>
+    <string name="package_name">com.molida.rbacapp</string>
+    <string name="custom_url_scheme">com.molida.rbacapp</string>
+</resources>
