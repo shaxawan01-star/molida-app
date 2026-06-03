@@ -16,6 +16,7 @@ jobs:
           java-version: '17'
       - name: Setup Android SDK
         uses: android-actions/setup-android@v2
+      - run: npx cap add android || true
       - run: npx cap sync android
       - name: Build APK
         run: |
@@ -26,3 +27,4 @@ jobs:
         with:
           name: app-debug
           path: android/app/build/outputs/apk/debug/app-debug.apk
+
